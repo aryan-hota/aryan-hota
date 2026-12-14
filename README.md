@@ -1,7 +1,7 @@
 
 <!-- ================= HEADER ================= -->
 
-<h1 align="center">Hi 👋, I'm Aryan Hota</h1>
+<h1 align="center">Hi, I'm Aryan Hota</h1>
 
 <h3 align="center">
   AI & ML Undergraduate | Agentic AI | RAG | MCP
@@ -13,7 +13,7 @@
 
 ---
 
-## 💫 About Me
+##  About Me
 
 I'm a third-year B.Tech student at **KIIT**, specializing in **Artificial Intelligence and Machine Learning**.
 
